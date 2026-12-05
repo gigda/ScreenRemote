@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">שלט מסך</string>
+    <string name="service_desc">מאפשר לשלוט במסך הזה מהטלפון דרך ה-WiFi: ניווט, לחיצות, עוצמת קול והקלדה.</string>
+</resources>
